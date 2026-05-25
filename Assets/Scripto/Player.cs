@@ -54,4 +54,22 @@ Vector3 move = new Vector3   #座標＋移動量＝制限値
         }
     }
     
-Move.X =Mathf 
+public GameObject LookAxis;
+public GameObject gyroAxis;
+private Vector3 look
+
+void update()
+{
+
+LookAngles .x += inputVelocity, y;
+LookAngles .y += inputVelocity, x;
+
+LookAngles.x = Mathf. Clape(LookAngles. x, -15 ,15);
+LookAngles.y = Mathf. Clape(LookAngles. y, -15 ,15);
+
+LookAxis. transform. eulerAngles = LookAngles;
+}
+
+LookAngles.x += inputMoveLookAngles .x += inputVelocity, y;
+LookAngles.y += inputMoveLookAngles .y += inputVelocity, x;
+

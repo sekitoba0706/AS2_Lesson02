@@ -1,0 +1,10 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="root-container" style="flex-grow: 1;">
+        <ui:VisualElement name="option-contaner" style="flex-grow: 1;">
+            <ui:Button text="終了" name="quit-button" style="height: 42px; width: 340px;"/>
+        </ui:VisualElement>
+        <ui:VisualElement name="score-container" style="flex-grow: 1;">
+            <ui:Label text="Label" name="score-rabel" style="height: 12px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
